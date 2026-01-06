@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en, bn" >
+<head>
+  <meta charset="UTF-8">
+  <title>T-AGRO FISH & POULTRY FEED INDUSTRIES LIMITED</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap"><link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css'><link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./nav_style.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> <link rel="stylesheet" href="./search_bar_style.css">
+
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!-- Start Landing Page -->
+      <div class="landing-page">
+        <header>
+          <div class="container">
+            <a href="#" class="logo"><img src="" alt="" srcset=""><b>T-AGRO FISH & POULTRY FEED INDUSTRIES LIMITED</b></a>
+            <ul class="menu">
+              <div class="menuToggle">
+                <i class="fa-solid fa-plus"></i>
+              </div>
+              <li style="--i: 0; --clr: #ff2971">
+                <a href="#">
+                  <i class="fa-solid fa-house"></i>
+                </a>
+              </li>
+              <li style="--i: 1; --clr: #fee800">
+                <a href="#">
+                  <i class="fa-regular fa-envelope-open"></i>
+                </a>
+              </li>
+              <li style="--i: 2; --clr: #04fc43">
+                <a href="#">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+              </li>
+              <li style="--i: 3; --clr: #fe00f1">
+                <a href="#">
+                  <i class="fa-solid fa-user"></i>
+                </a>
+              </li>
+              <li style="--i: 4; --clr: #FF0000">
+                <a href="#">
+                  <i class="fa-solid fa-trash"></i>
+                </a>
+              </li>
+              <li style="--i: 5; --clr: #fea600">
+                <a href="#">
+                  <i class="fa-solid fa-file-code"></i>
+                </a>
+              </li>
+              <li style="--i: 6; --clr: #a529ff">
+                <a href="#">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </a>
+              </li>
+              <li style="--i: 7; --clr: #01bdab">
+                <a href="#">
+                  <i class="fa-solid fa-desktop"></i>
+                </a>
+              </li>
+            </ul>
+            <ul class="links">
+              <nav>
+                <!-- Other nav items like logo and links go here -->
+                <div class="nav-search-box">
+                  <input type="text" name="search" id="search" placeholder="Search..." onkeyup="searchFunction()">
+                  <i class="fa-solid fa-magnifying-glass" onclick="searchFunction()"></i>
+                </div>
+              </nav>            
+              <li>Home</li>
+              <li>About Us</li>
+              <li>Work</li>
+              <li>Info</li>
+              <li><a href="./ani_login_index.html" id="start-account-link">Get Started</a></li>
+
+            </ul>
+          </div>
+        </header>
+        <div class="opp"><iframe src="aurora_index.html" title="Aurora Page"></iframe></div>
+        <div class="content">
+          <iframe src="./cardslider_index.html" frameborder="0"></iframe>
+          <div class="container">
+            <div class="info">
+          </div>
+        </div>
+      </div>
+      <footer><div class="footer"><iframe src="./footer_index.html" frameborder="0"></iframe></div></footer>
+      <!-- End Landing Page -->
+<!-- partial -->
+  <script src="./script.js"></script>
+  <script src="./search_box_script.js"></script>
+  <script>// This is a placeholder for your sign-in status check
+    var isUserSignedIn = false; // Change this based on your sign-in logic
+    
+    // Function to update the link text and URL
+    function updateLink() {
+      var link = document.getElementById('start-account-link');
+      if (isUserSignedIn) {
+        link.textContent = 'Account';
+        link.href = './user_account.html'; // Change to the path of your account page
+      } else {
+        link.textContent = 'Get Started';
+        link.href = './ani_login_index.html';
+      }
+    }
+    
+    // Call updateLink on page load and after sign-in status changes
+    window.onload = updateLink;
+    </script>
+
+</body>
+</html>

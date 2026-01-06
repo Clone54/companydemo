@@ -1,0 +1,47 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding doesn't affect overall width */
+}
+
+/* Style for the search box within the nav bar */
+.nav-search-box {
+    position: relative; /* Position relative to the nav bar */
+    height: 40px; /* Height of the search box */
+    line-height: 40px; /* Align text vertically */
+    background: #fff; /* White background for the search box */
+    border-radius: 20px; /* Rounded corners */
+    padding: 0 20px; /* Spacing inside the search box */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+}
+
+/* Style for the input field within the search box */
+.nav-search-box input {
+    border: none;
+    outline: none;
+    font-weight: 500;
+    width: 0;
+    transition: width 0.8s ease-out;
+    background: transparent;
+    margin-right: 10px; /* Space between input and icon */
+}
+
+/* Style for the search icon within the search box */
+.nav-search-box i {
+    color: #333; /* Icon color */
+    font-size: 1.2em; /* Icon size */
+    cursor: pointer; /* Change cursor on hover */
+}
+
+/* Expand input field on hover */
+.nav-search-box:hover input {
+    width: 240px; /* Width of input when expanded */
+}
+
+/* Adjustments for smaller screens */
+@media (max-width: 768px) {
+    .nav-search-box:hover input {
+        width: 120px; /* Smaller width on mobile devices */
+    }
+}
